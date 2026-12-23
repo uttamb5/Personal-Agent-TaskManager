@@ -1,0 +1,17 @@
+# LLM
+anthropic>=0.40.0
+
+# Config
+python-dotenv>=1.0.1
+
+# Google APIs (OAuth + Gmail, Calendar, Docs, Drive, Sheets)
+google-api-python-client>=2.150.0
+google-auth-oauthlib>=1.2.1
+google-auth-httplib2>=0.2.0
+
+# Chat interfaces & tools
+python-telegram-bot>=21.6
+slack-bolt>=1.21.0
+
+# Testing
+pytest>=8.3.0

@@ -1,0 +1,17 @@
+services:
+  agent:
+    build: .
+    container_name: uttam-personal-agent
+    env_file:
+      - .env
+    environment:
+      - RUNNING_IN_DOCKER=1
+    volumes:
+      - ./data:/app/data
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    stdin_open: true
+    tty: true
+    # No published ports needed: Telegram uses long polling and Slack uses Socket Mode.

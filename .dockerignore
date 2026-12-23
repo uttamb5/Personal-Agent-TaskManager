@@ -1,0 +1,14 @@
+.env
+.git
+.gitignore
+.venv
+venv
+data
+credentials.json
+token.json
+__pycache__
+*.py[cod]
+.pytest_cache
+tests
+Uttam-Agent-ABOUT.md
+README.md
